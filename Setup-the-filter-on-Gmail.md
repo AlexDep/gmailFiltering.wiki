@@ -16,13 +16,16 @@ Reach Gmail : https://mail.google.com/mail/u/0/#inbox
  - _Subjects_ : the title of the email
  - _Includes the words_ : the words the emails contains
 
-**7. The emails you will receive from the Facebook's group are shortened. The filter will act only on the first few words**
+**7. The emails you will receive from the Facebook's group are shortened. The filter will act only on the first few wordsof the publication**
 
 **8. How to write the filter :**
 
 Use the name of the Facebook group to filter only these email. To add a group, for example "Amsterdam Rent Room Studio Apartment 2019", you must use **""** this : 
 
-**9. To write more than one expression, you can write this way using the vertical bar ( _|_ ) which is the **OR** operator : _"Expression 1" | Expression 2"_**
+**9. To write more than one expression, you can write this way using the vertical bar (|) which is the **OR** operator : _"Expression 1" | Expression 2"_**
+
+**10. This example show what you get using 3 name's group
+
 
 
 
