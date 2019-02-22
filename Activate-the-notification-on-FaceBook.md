@@ -1,4 +1,4 @@
-# How to activate the notification on FaceBook ?#
+# How to activate the notification on FaceBook ?
 Reach Facebook : https://www.facebook.com/
 
 
