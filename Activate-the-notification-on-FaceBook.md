@@ -39,7 +39,7 @@ Reach Facebook : https://www.facebook.com/
 
 ![](https://i.postimg.cc/fLKr1y6s/9-Turn-All-Posts-Forgroups.png)
 
-**10. Go to the next step.**
+**10. Go to the next step : [CLICK HERE](https://github.com/AlexDep/gmailFiltering/wiki/Setup-the-filter-on-Gmail).**
 
 
 
