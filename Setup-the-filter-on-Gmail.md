@@ -1,4 +1,4 @@
-## How to setup filters on Gmail ?## 
+## How to setup filters on Gmail ? 
 
 Reach Gmail : https://mail.google.com/mail/u/0/#inbox
 
