@@ -35,7 +35,7 @@ Reach Facebook : https://www.facebook.com/
 
 ![](https://i.postimg.cc/mDRndCpV/8-Edit-Group-Notif.png)
 
-**9. Turn on All posts of group receiving :**
+**9. Turn on "All posts" of group receiving :**
 
 ![](https://i.postimg.cc/fLKr1y6s/9-Turn-All-Posts-Forgroups.png)
 
